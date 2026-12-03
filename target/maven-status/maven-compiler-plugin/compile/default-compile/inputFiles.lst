@@ -1,0 +1,11 @@
+C:\Yproj\labJava\lab8\src\main\java\ru\lab8\dao\MusicDao.java
+C:\Yproj\labJava\lab8\src\main\java\ru\lab8\entity\Album.java
+C:\Yproj\labJava\lab8\src\main\java\ru\lab8\entity\Artist.java
+C:\Yproj\labJava\lab8\src\main\java\ru\lab8\entity\Composition.java
+C:\Yproj\labJava\lab8\src\main\java\ru\lab8\listener\InitListener.java
+C:\Yproj\labJava\lab8\src\main\java\ru\lab8\servlet\AlbumServlet.java
+C:\Yproj\labJava\lab8\src\main\java\ru\lab8\servlet\ArtistServlet.java
+C:\Yproj\labJava\lab8\src\main\java\ru\lab8\servlet\AutocompleteServlet.java
+C:\Yproj\labJava\lab8\src\main\java\ru\lab8\servlet\CompositionServlet.java
+C:\Yproj\labJava\lab8\src\main\java\ru\lab8\servlet\QueryServlet.java
+C:\Yproj\labJava\lab8\src\main\java\ru\lab8\util\HibernateUtil.java
